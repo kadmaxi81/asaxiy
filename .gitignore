@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+
+.venv/
+.idea/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+*.pyc
+*.pyo
+*.log
+*.backup
+*.dump
+*.zip
